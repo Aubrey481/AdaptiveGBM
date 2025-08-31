@@ -1,0 +1,36 @@
+# Test dependencies for AdaptiveGB HPC project
+# Install with: pip install -r requirements-test.txt
+
+# Core testing framework
+pytest>=7.4.0
+pytest-cov>=6.2.1
+pytest-mock>=3.14.1
+pytest-xdist>=3.3.1
+
+# Code quality and linting
+flake8>=6.0.0
+black>=23.0.0
+isort>=5.12.0
+mypy>=1.5.0
+
+# Security scanning
+bandit>=1.7.5
+safety>=2.3.0
+
+# Additional testing utilities
+pytest-html>=4.1.1
+pytest-metadata>=3.1.1
+pytest-json-report>=1.5.0
+
+# Performance testing
+psutil>=5.9.0
+
+# Mocking and test data
+factory-boy>=3.2.1
+faker>=19.0.0
+
+# Coverage reporting
+coverage>=7.2.0
+
+# Documentation testing
+doctest-ignore-unicode>=0.1.2

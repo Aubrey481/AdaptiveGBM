@@ -1,0 +1,13 @@
+numpy
+scikit-learn
+lightgbm
+dask
+distributed
+dask-jobqueue
+joblib
+fastapi
+uvicorn
+dash
+plotly
+mlflow
+scikit-learn
